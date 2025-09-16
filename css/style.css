@@ -1,0 +1,23 @@
+.rect:hover {
+    fill: rgb(27, 83, 53);
+    stroke: black;
+    transition-duration: 0.5s;
+}
+
+.square:hover {
+    fill: aquamarine;
+    stroke: black;
+    transition-duration: 0.5s;
+}
+
+.elipse:hover {
+    fill: rgb(202, 51, 192);
+    stroke: rgb(36, 221, 181);
+    transition-duration: 0.5s;
+}
+
+.circle:hover {
+    fill: rgb(106, 140, 233);
+    stroke: rgb(224, 89, 68);
+    transition-duration: 0.5s;
+}
